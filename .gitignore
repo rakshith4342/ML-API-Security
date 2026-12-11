@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+
+# Build outputs
+dashboard/dist/
+*.log
+
+# Generated data / artifacts (keep trained model or regenerate via script)
+ml-service/data/*.csv

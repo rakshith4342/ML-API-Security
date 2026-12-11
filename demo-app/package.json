@@ -1,0 +1,11 @@
+{
+  "name": "homely-hub-demo-app",
+  "version": "1.1.0",
+  "description": "Lightweight Homely Hub-style REST API demo application demonstrating modular ML-API-Security middleware integration",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node standalone.js",
+    "seed": "node seed.js"
+  }
+}

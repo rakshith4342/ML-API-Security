@@ -1,0 +1,426 @@
+{
+  "model_name": "IsolationForest",
+  "model_version": "1.1.0",
+  "trained_at": "2026-12-11T07:34:17.180984+00:00",
+  "synthetic_dataset": true,
+  "dataset_notice": "SYNTHETIC DATASET: Generated programmatically with fixed seeds and deterministic hashing for training, validation, and evaluation. Synthetic evaluation does NOT establish real-world security effectiveness.",
+  "synthetic_evaluation_disclaimer": "Metrics below reflect controlled synthetic test scenarios including overlapping normal/abnormal profiles and unseen test-only patterns; synthetic evaluation does not establish real-world production security effectiveness.",
+  "seed": 42,
+  "window_seconds": 300,
+  "feature_names": [
+    "total_requests",
+    "request_frequency",
+    "avg_time_between_requests",
+    "unique_endpoints",
+    "unique_resource_ids",
+    "failed_request_count",
+    "failed_request_ratio",
+    "sensitive_endpoint_frequency",
+    "get_to_post_ratio",
+    "avg_response_time",
+    "repeated_resource_access"
+  ],
+  "hyperparameters": {
+    "n_estimators": 250,
+    "contamination": 0.06,
+    "decision_threshold": 0.0,
+    "max_samples": "auto",
+    "random_state": 42
+  },
+  "datasets": {
+    "train_rows": 1524,
+    "train_normal_rows": 1500,
+    "train_anomaly_rows": 24,
+    "validation_rows": 560,
+    "test_rows": 780,
+    "test_normal_rows": 500,
+    "test_anomaly_rows": 280,
+    "test_unseen_anomaly_rows": 80
+  },
+  "scaler_stats": {
+    "total_requests": {
+      "mean": 11.9724,
+      "std": 8.1257
+    },
+    "request_frequency": {
+      "mean": 2.3945,
+      "std": 1.6251
+    },
+    "avg_time_between_requests": {
+      "mean": 28.6603,
+      "std": 40.2976
+    },
+    "unique_endpoints": {
+      "mean": 3.9803,
+      "std": 1.1832
+    },
+    "unique_resource_ids": {
+      "mean": 2.6877,
+      "std": 3.1535
+    },
+    "failed_request_count": {
+      "mean": 0.7559,
+      "std": 1.5726
+    },
+    "failed_request_ratio": {
+      "mean": 0.0585,
+      "std": 0.0986
+    },
+    "sensitive_endpoint_frequency": {
+      "mean": 0.6196,
+      "std": 0.6217
+    },
+    "get_to_post_ratio": {
+      "mean": 7.3642,
+      "std": 6.2887
+    },
+    "avg_response_time": {
+      "mean": 80.3562,
+      "std": 18.4599
+    },
+    "repeated_resource_access": {
+      "mean": 4.1522,
+      "std": 2.6609
+    }
+  },
+  "validation_tuning": [
+    {
+      "contamination": 0.015,
+      "decision_threshold": -0.03,
+      "precision": 1.0,
+      "recall": 0.6813,
+      "f1_score": 0.8104,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.9089,
+      "confusion_matrix": {
+        "tn": 400,
+        "fp": 0,
+        "fn": 51,
+        "tp": 109
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.015,
+      "decision_threshold": 0.0,
+      "precision": 0.9835,
+      "recall": 0.7438,
+      "f1_score": 0.847,
+      "false_positive_rate": 0.005,
+      "accuracy": 0.9232,
+      "confusion_matrix": {
+        "tn": 398,
+        "fp": 2,
+        "fn": 41,
+        "tp": 119
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.015,
+      "decision_threshold": 0.03,
+      "precision": 0.9504,
+      "recall": 0.8375,
+      "f1_score": 0.8904,
+      "false_positive_rate": 0.0175,
+      "accuracy": 0.9411,
+      "confusion_matrix": {
+        "tn": 393,
+        "fp": 7,
+        "fn": 26,
+        "tp": 134
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.025,
+      "decision_threshold": -0.03,
+      "precision": 0.9829,
+      "recall": 0.7188,
+      "f1_score": 0.8303,
+      "false_positive_rate": 0.005,
+      "accuracy": 0.9161,
+      "confusion_matrix": {
+        "tn": 398,
+        "fp": 2,
+        "fn": 45,
+        "tp": 115
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.025,
+      "decision_threshold": 0.0,
+      "precision": 0.9618,
+      "recall": 0.7875,
+      "f1_score": 0.866,
+      "false_positive_rate": 0.0125,
+      "accuracy": 0.9304,
+      "confusion_matrix": {
+        "tn": 395,
+        "fp": 5,
+        "fn": 34,
+        "tp": 126
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.025,
+      "decision_threshold": 0.03,
+      "precision": 0.9351,
+      "recall": 0.9,
+      "f1_score": 0.9172,
+      "false_positive_rate": 0.025,
+      "accuracy": 0.9536,
+      "confusion_matrix": {
+        "tn": 390,
+        "fp": 10,
+        "fn": 16,
+        "tp": 144
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.04,
+      "decision_threshold": -0.03,
+      "precision": 0.9504,
+      "recall": 0.8375,
+      "f1_score": 0.8904,
+      "false_positive_rate": 0.0175,
+      "accuracy": 0.9411,
+      "confusion_matrix": {
+        "tn": 393,
+        "fp": 7,
+        "fn": 26,
+        "tp": 134
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.04,
+      "decision_threshold": 0.0,
+      "precision": 0.9304,
+      "recall": 0.9187,
+      "f1_score": 0.9245,
+      "false_positive_rate": 0.0275,
+      "accuracy": 0.9571,
+      "confusion_matrix": {
+        "tn": 389,
+        "fp": 11,
+        "fn": 13,
+        "tp": 147
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.04,
+      "decision_threshold": 0.03,
+      "precision": 0.8667,
+      "recall": 0.975,
+      "f1_score": 0.9176,
+      "false_positive_rate": 0.06,
+      "accuracy": 0.95,
+      "confusion_matrix": {
+        "tn": 376,
+        "fp": 24,
+        "fn": 4,
+        "tp": 156
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.06,
+      "decision_threshold": -0.03,
+      "precision": 0.929,
+      "recall": 0.9,
+      "f1_score": 0.9143,
+      "false_positive_rate": 0.0275,
+      "accuracy": 0.9518,
+      "confusion_matrix": {
+        "tn": 389,
+        "fp": 11,
+        "fn": 16,
+        "tp": 144
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.06,
+      "decision_threshold": 0.0,
+      "precision": 0.8857,
+      "recall": 0.9688,
+      "f1_score": 0.9254,
+      "false_positive_rate": 0.05,
+      "accuracy": 0.9554,
+      "confusion_matrix": {
+        "tn": 380,
+        "fp": 20,
+        "fn": 5,
+        "tp": 155
+      },
+      "roc_auc": 0.9931
+    },
+    {
+      "contamination": 0.06,
+      "decision_threshold": 0.03,
+      "precision": 0.8122,
+      "recall": 1.0,
+      "f1_score": 0.8964,
+      "false_positive_rate": 0.0925,
+      "accuracy": 0.9339,
+      "confusion_matrix": {
+        "tn": 363,
+        "fp": 37,
+        "fn": 0,
+        "tp": 160
+      },
+      "roc_auc": 0.9931
+    }
+  ],
+  "evaluation": {
+    "isolation_forest": {
+      "precision": 0.9195,
+      "recall": 0.9786,
+      "f1_score": 0.9481,
+      "false_positive_rate": 0.048,
+      "accuracy": 0.9615,
+      "confusion_matrix": {
+        "tn": 476,
+        "fp": 24,
+        "fn": 6,
+        "tp": 274
+      },
+      "roc_auc": 0.996
+    },
+    "rule_based_baseline": {
+      "precision": 0.9931,
+      "recall": 0.5143,
+      "f1_score": 0.6776,
+      "false_positive_rate": 0.002,
+      "accuracy": 0.8244,
+      "confusion_matrix": {
+        "tn": 499,
+        "fp": 1,
+        "fn": 136,
+        "tp": 144
+      }
+    },
+    "rule_baseline_notes": "Aligned with backend/src/engines/ruleEngine.js rate-limit (40 req/60s) and repeated-failure (>=5 failed requests) rules.",
+    "unseen_scenarios_summary": {
+      "count": 80,
+      "ml_detected_count": 80,
+      "ml_recall": 1.0
+    },
+    "scenario_breakdown": {
+      "excessive_sensitive": {
+        "count": 50,
+        "is_anomaly_scenario": true,
+        "unseen_in_training": false,
+        "ml_detected_count": 47,
+        "ml_detection_rate": 0.94,
+        "rule_baseline_detected_count": 37,
+        "rule_baseline_detection_rate": 0.74
+      },
+      "harvesting": {
+        "count": 50,
+        "is_anomaly_scenario": true,
+        "unseen_in_training": false,
+        "ml_detected_count": 50,
+        "ml_detection_rate": 1.0,
+        "rule_baseline_detected_count": 7,
+        "rule_baseline_detection_rate": 0.14
+      },
+      "normal_active_booker": {
+        "count": 110,
+        "is_anomaly_scenario": false,
+        "unseen_in_training": false,
+        "ml_detected_count": 0,
+        "ml_detection_rate": 0.0,
+        "rule_baseline_detected_count": 0,
+        "rule_baseline_detection_rate": 0.0
+      },
+      "normal_brief_session": {
+        "count": 38,
+        "is_anomaly_scenario": false,
+        "unseen_in_training": false,
+        "ml_detected_count": 9,
+        "ml_detection_rate": 0.2368,
+        "rule_baseline_detected_count": 0,
+        "rule_baseline_detection_rate": 0.0
+      },
+      "normal_casual_browser": {
+        "count": 152,
+        "is_anomaly_scenario": false,
+        "unseen_in_training": false,
+        "ml_detected_count": 1,
+        "ml_detection_rate": 0.0066,
+        "rule_baseline_detected_count": 0,
+        "rule_baseline_detection_rate": 0.0
+      },
+      "normal_indecisive_comparer": {
+        "count": 62,
+        "is_anomaly_scenario": false,
+        "unseen_in_training": false,
+        "ml_detected_count": 2,
+        "ml_detection_rate": 0.0323,
+        "rule_baseline_detected_count": 1,
+        "rule_baseline_detection_rate": 0.0161
+      },
+      "normal_power_browser": {
+        "count": 62,
+        "is_anomaly_scenario": false,
+        "unseen_in_training": false,
+        "ml_detected_count": 12,
+        "ml_detection_rate": 0.1935,
+        "rule_baseline_detected_count": 0,
+        "rule_baseline_detection_rate": 0.0
+      },
+      "normal_returning_member": {
+        "count": 76,
+        "is_anomaly_scenario": false,
+        "unseen_in_training": false,
+        "ml_detected_count": 0,
+        "ml_detection_rate": 0.0,
+        "rule_baseline_detected_count": 0,
+        "rule_baseline_detection_rate": 0.0
+      },
+      "repeated_failures": {
+        "count": 50,
+        "is_anomaly_scenario": true,
+        "unseen_in_training": false,
+        "ml_detected_count": 50,
+        "ml_detection_rate": 1.0,
+        "rule_baseline_detected_count": 50,
+        "rule_baseline_detection_rate": 1.0
+      },
+      "subtle_scraper": {
+        "count": 50,
+        "is_anomaly_scenario": true,
+        "unseen_in_training": false,
+        "ml_detected_count": 47,
+        "ml_detection_rate": 0.94,
+        "rule_baseline_detected_count": 0,
+        "rule_baseline_detection_rate": 0.0
+      },
+      "unseen_low_and_slow_idor": {
+        "count": 40,
+        "is_anomaly_scenario": true,
+        "unseen_in_training": true,
+        "ml_detected_count": 40,
+        "ml_detection_rate": 1.0,
+        "rule_baseline_detected_count": 40,
+        "rule_baseline_detection_rate": 1.0
+      },
+      "unseen_mixed_burst_exfil": {
+        "count": 40,
+        "is_anomaly_scenario": true,
+        "unseen_in_training": true,
+        "ml_detected_count": 40,
+        "ml_detection_rate": 1.0,
+        "rule_baseline_detected_count": 10,
+        "rule_baseline_detection_rate": 0.25
+      }
+    }
+  },
+  "artifact_path": "isolation_forest_pipeline.joblib"
+}
